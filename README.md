@@ -1,12 +1,21 @@
-# PocketTG ADV
+# PocketTG-ADV · PocketTGPlus translation and Telegram pager
 
-Telegram Bot API tools for the **M5Stack Cardputer ADV**. This fork has two
-different targets. Both are Telegram-only.
+**English** · [Русский](README.ru.md) · [Cardputer ADV guide](https://sanekaleskandrov.github.io/pockettg/)
 
-| I want to… | Use |
+**Looking for the Telegram-style chat interface?** That is **PocketTGPlus**.
+It has a chat list, chat photos, drafts, attachments and voice messages.
+`PocketTG-EN.bin` is an English copy of that same graphical client.
+**`Pager-ADV.bin` is a different app.** It only shows a text preview of the
+latest message and accepts reply commands.
+
+| What you need | What to use |
 |---|---|
-| Build a small text pager with English and Russian menus | [Pager/Pager.ino](Pager/Pager.ino) |
-| Translate my existing standalone PocketTGPlus firmware into English | [tools/english.py](tools/english.py) |
+| Keep the graphical interface and translate its menus | [English converter](#english-ui-for-an-existing-pockettgplus) with your own `PocketTGPlus.bin` |
+| Build a simple text pager for a Telegram bot | [Pager/Pager.ino](Pager/Pager.ino) and the [setup instructions](#setup) |
+
+This repository is a fork of the **text pager**. It includes a local
+translation tool for PocketTGPlus. The graphical client's source and
+firmware are not included in the repository or release.
 
 ## Telegram pager
 
@@ -84,12 +93,6 @@ settings, so keep it private. Neither input nor output is distributed here.
 
 ## По-русски
 
-`Pager` — отдельный текстовый клиент для бота. Создай `/pager.cfg` на карте:
-имя сети, пароль, токен и `ru`, каждый пункт с новой строки. **Tab** меняет
-язык интерфейса. Для ответа последнему собеседнику набери `l Hello` и нажми
-Enter. Ключ в исходники добавлять не нужно.
-
-Если у тебя уже есть поддерживаемый `PocketTGPlus.bin`, скрипт `english.py`
-создаст локальную английскую копию. Исходный файл сохраняется.
+[PocketTGPlus и текстовый пейджер: отличия, перевод и настройка](README.ru.md)
 
 Upstream licensing and credits: [GPLv3](LICENSE) · [original pager](https://github.com/pxn00/telegram-pager-cardputer).
