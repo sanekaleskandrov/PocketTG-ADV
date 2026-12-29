@@ -1,0 +1,16 @@
+*.bin
+*.elf
+*.map
+*.cfg
+*.conf
+*.json
+*.txt
+*.log
+*.zip
+*.pem
+*.key
+*.rgb
+.env*
+build/
+__pycache__/
+ptg-cache/
